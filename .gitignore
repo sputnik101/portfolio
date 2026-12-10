@@ -3,3 +3,6 @@ img/cases/systeme/_prev/
 img/cases/hostvds/*.png
 _tools/
 img/cases/vzr/*.png
+
+# Локальный архив старой версии
+archive-2026-12-10/

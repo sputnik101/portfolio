@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Зарубка: Android-календарь от идеи до RuStore — Сергей Щербаков</title>
+    <meta name="description" content="Кейс: свой Android-календарь без рекламы и подписок. Продукт, дизайн и релиз 1.0 в RuStore.">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Зарубка: Android-календарь от идеи до RuStore">
+    <meta property="og:description" content="MVP без облака и аккаунтов, три способа ввода и релиз в RuStore.">
+    <meta property="og:image" content="https://sputnik101.github.io/portfolio/img/portfolio/cover-zarubka-wide.jpg">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <header class="site-head">
+        <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18 14h14v72H18zM53 14h14v72H53zM88 14h14v94H88zM18 72h84v14H18z"/></svg>Сергей Щербаков</a>
+        <nav class="site-nav" aria-label="Разделы">
+            <a href="index.html#work">Все работы</a>
+            <a href="index.html#contact">Контакты</a>
+            <a class="nav-cta" href="https://t.me/ionizy" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
+        </nav>
+    </header>
+
+    <main class="case">
+
+        <a class="back" href="index.html#work">← Все работы</a>
+
+        <section class="case-hero">
+            <p class="mono">Кейс · 2026 · пет-проект</p>
+            <h1>Зарубка: календарь, задачи и заметки — от идеи до RuStore</h1>
+            <p class="case-lead">Свой Android-календарь без рекламы и подписок: задачи, заметки текстом, голосом и видеокружками. Я придумал продукт, спроектировал интерфейс и довёл его до релиза.</p>
+
+            <dl class="tldr">
+                <div>
+                    <dt>Задача</dt>
+                    <dd>Сделать календарь, которым пользуешься, а не который продаёт тебе подписку.</dd>
+                </div>
+                <div>
+                    <dt>Роль</dt>
+                    <dd>Продукт и дизайн; код написан с помощью ИИ.</dd>
+                </div>
+                <div>
+                    <dt>Решение</dt>
+                    <dd>MVP без облака и аккаунтов, тёмный интерфейс, быстрый ввод.</dd>
+                </div>
+                <div>
+                    <dt>Результат</dt>
+                    <dd>1.0 в RuStore 21.11.2026; затем 1.0.1 с добровольной поддержкой.</dd>
+                </div>
+            </dl>
+        </section>
+
+        
+
+        <figure class="case-cover">
+            <img src="img/zarubka-cover.jpg" alt="Зарубка: календарь, задачи и заметки" loading="eager">
+            <figcaption>Три раздела и быстрый ввод: текст, голос и видеокружок.</figcaption>
+        </figure>
+
+        <div class="case-grid">
+
+            <article class="case-body">
+
+                <section>
+                    <h2><span>01</span>Контекст</h2>
+                    <p>Календари и органайзеры на Android часто перегружены: реклама, подписки, десятки функций, которые нужны раз в год. Мне хотелось простой инструмент: быстро записать мысль, поставить задачу и увидеть день, а не витрину функций.</p>
+                    <p>Ограничения были честные: один человек, без бюджета, без команды и без серверов. Код писала нейросеть по моим требованиям, поэтому всё, что можно не делать в первой версии, я сознательно вырезал.</p>
+                </section>
+
+                <section>
+                    <h2><span>02</span>Развилки</h2>
+                    <div class="decisions">
+                        <div class="decision">
+                            <span class="label">Платформа</span>
+                            <h3>Локальное хранилище вместо облака</h3>
+                            <p>Без аккаунтов, синхронизации и сервера. Это быстрее в разработке, дешевле в поддержке и честнее по приватности. Облако и шаринг — после того, как продукт кому-то понадобится.</p>
+                        </div>
+                        <div class="decision">
+                            <span class="label">Ввод</span>
+                            <h3>Текст, голос и видеокружки</h3>
+                            <p>Заметка должна создаваться за пару секунд: не всегда удобно печатать. Три способа ввода — это не «фичи ради фич», а разные ситуации: за рулём, на встрече, на ходу.</p>
+                        </div>
+                        <div class="decision">
+                            <span class="label">Релиз</span>
+                            <h3>RuStore, а не «потом в Google Play»</h3>
+                            <p>Российский магазин, понятная модерация и живые пользователи сейчас. Публикация 1.0 заняла меньше времени, чем ещё один месяц полировки.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2><span>03</span>Решение</h2>
+                    <p>Три раздела — «Календарь», «Задачи» и «Заметки» — живут в одном приложении и переключаются вкладками. Тёмная тема, крупные интервалы, быстрые действия внизу: записать голос, снять кружок, добавить текст.</p>
+
+                    <figure class="figure">
+                        <img src="img/zarubka-cover.jpg" alt="Экраны приложения «Зарубка»: заметки, календарь и задачи" loading="lazy">
+                        <figcaption>Три раздела и быстрый ввод: текст, голос, видеокружок.</figcaption>
+                    </figure>
+                </section>
+
+                <section>
+                    <h2><span>04</span>Что вырезал из MVP</h2>
+                    <ul class="bullets">
+                        <li>Облачную синхронизацию и аккаунты — сначала локальные данные.</li>
+                        <li>Совместные календари и шаринг задач.</li>
+                        <li>Веб-версию и интеграции с внешними сервисами.</li>
+                    </ul>
+                    <p>Это не «не успел», а осознанный скоуп: каждая из этих вещей удваивает поддержку и откладывает релиз.</p>
+                </section>
+
+                <section>
+                    <h2><span>05</span>Результат</h2>
+                    <div class="result-band">
+                        <p class="result-big">1.0</p>
+                        <p class="result-small">В RuStore с 21.11.2026; затем 1.0.1 с добровольной поддержкой.</p>
+                    </div>
+                    <p class="note"><b>Честно о метриках.</b> Установки и удержание я не собирал: это следующий шаг. Сейчас важнее отзывы первых пользователей и понимание, какие сценарии реально используются.</p>
+                
+                    <div class="evidence">
+                        <div>
+                            <p class="mono">Что бы я измерил</p>
+                            <ul>
+                            <li>D7 retention и возврат на второй день.</li>
+                            <li>Долю заметок, созданных голосом или кружком.</li>
+                            <li>Долю задач, созданных из заметок.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="mono">Как я влиял</p>
+                            <ul>
+                            <li>Определил MVP и вырезал облако, аккаунты и шаринг.</li>
+                            <li>Спроектировал три способа ввода и тёмный интерфейс.</li>
+                            <li>Вёл релиз: карточка, скриншоты, политика, модерация.</li>
+                            </ul>
+                        </div>
+                    </div>
+</section>
+
+                <section>
+                    <h2><span>06</span>Чему научился</h2>
+                    <ul class="bullets">
+                        <li>Скоуп важнее скорости: лучше выпустить три функции, но целиком.</li>
+                        <li>Релиз — это продуктовая работа: карточка, скриншоты, политика, модерация.</li>
+                        <li>ИИ ускоряет код, но не отменяет проектирование: требования и состояния всё равно мои.</li>
+                    </ul>
+                </section>
+
+            </article>
+
+            <aside class="case-side" aria-label="Факты о проекте">
+                <dl>
+                    <dt>Роль</dt>
+                    <dd>Продукт и дизайн</dd>
+                    <dt>Платформа</dt>
+                    <dd>Android, RuStore</dd>
+                    <dt>Релиз</dt>
+                    <dd>1.0 — 21.11.2026; 1.0.1 — донаты</dd>
+                    <dt>Код</dt>
+                    <dd>Написан с помощью ИИ по моим требованиям</dd>
+                    <dt>Статус</dt>
+                    <dd>Живой продукт, развивается</dd>
+                </dl>
+                <a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/ru.zarubka.app" target="_blank" rel="noopener noreferrer">Открыть в RuStore ↗</a>
+            </aside>
+
+        </div>
+
+        <a class="next" href="case-gis.html">
+            <span>
+                <span class="mono">Следующий кейс</span>
+                <span class="next-title">Своя ГИС <span aria-hidden="true">→</span></span>
+                <span class="next-sub">Навигатор для пеших: «успею ли», шаблоны маршрутов, живой прототип.</span>
+            </span>
+            <img src="img/gis/p4.webp" alt="" loading="lazy">
+        </a>
+
+    </main>
+
+    <footer class="site-foot">
+        
+        <svg class="foot-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18 14h14v72H18zM53 14h14v72H53zM88 14h14v94H88zM18 72h84v14H18z"/></svg><span>© 2026 Сергей Щербаков</span>
+        <span><a href="https://t.me/ionizy" target="_blank" rel="noopener noreferrer">@ionizy</a> · <a href="mailto:ionizy@gmail.com">ionizy@gmail.com</a></span>
+        <a href="#top">Наверх ↑</a>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

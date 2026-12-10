@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Своя ГИС: навигатор для пеших — Сергей Щербаков</title>
+    <meta name="description" content="Личный продукт: навигатор, который отвечает «успею ли». Шаблоны маршрутов, прогноз диапазоном, живой прототип.">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Своя ГИС: навигатор, который отвечает «успею ли»">
+    <meta property="og:description" content="Навигатор для тех, кто без машины: шаблоны маршрутов и прогноз с запасом.">
+    <meta property="og:image" content="https://sputnik101.github.io/portfolio/img/og.jpg">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <header class="site-head">
+        <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18 14h14v72H18zM53 14h14v72H53zM88 14h14v94H88zM18 72h84v14H18z"/></svg>Сергей Щербаков</a>
+        <nav class="site-nav" aria-label="Разделы">
+            <a href="index.html#work">Все работы</a>
+            <a href="index.html#contact">Контакты</a>
+            <a class="nav-cta" href="https://t.me/ionizy" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
+        </nav>
+    </header>
+
+    <main class="case">
+
+        <a class="back" href="index.html#work">← Все работы</a>
+
+        <section class="case-hero">
+            <p class="mono">Кейс · 2026 · личный продукт</p>
+            <h1>Своя ГИС: навигатор, который отвечает «успею ли»</h1>
+            <p class="case-lead">Личный продукт: навигатор для тех, кто без машины. Не «какой маршрут», а «какой надёжный»: шаблоны поездок, прогноз диапазоном и ответ на вопрос «выйти до».</p>
+
+            <dl class="tldr">
+                <div>
+                    <dt>Задача</dt>
+                    <dd>Навигаторы оптимизируют под машину; пешеходу нужно понимать, успеет ли он.</dd>
+                </div>
+                <div>
+                    <dt>Роль</dt>
+                    <dd>Продукт и дизайн: идея, сценарии, дизайн-система, прототип.</dd>
+                </div>
+                <div>
+                    <dt>Решение</dt>
+                    <dd>Карта — фон, шаблоны маршрутов, прогноз «успею / не успею» с запасом.</dd>
+                </div>
+                <div>
+                    <dt>Результат</dt>
+                    <dd>Живой прототип: 145 автотестов, 2 тестера, 12 версий.</dd>
+                </div>
+            </dl>
+        </section>
+
+        
+
+        <figure class="case-cover is-mid">
+            <img src="img/gis-cover.jpg" alt="Своя ГИС: маршрут на метро" loading="eager">
+            <figcaption>«Выходи до 8:29»: прогноз, запас и разбивка по шагам.</figcaption>
+        </figure>
+
+        <div class="case-grid">
+
+            <article class="case-body">
+
+                <section>
+                    <h2><span>01</span>Контекст</h2>
+                    <p>Я вырос из редизайна ГИС для городского транспорта. Там карта — рабочий инструмент для инженера; здесь — инструмент для человека, который каждое утро решает одну задачу: «выйти сейчас или подождать?».</p>
+                    <p>Обычные навигаторы отвечают «какой маршрут», но не «насколько он надёжен». В дождь, в час пик, с пересадкой на метро ответ меняется. Нужен был продукт, который показывает не одну цифру, а диапазон и запас.</p>
+                </section>
+
+                <section>
+                    <h2><span>02</span>Принципы</h2>
+                    <ul class="bullets">
+                        <li>Карта — фон, а не дашборд. В фокусе — маршрут и решение.</li>
+                        <li>Не «время в пути», а «успею ли»: диапазон, запас и вероятность.</li>
+                        <li>Шаблоны вместо ежедневного поиска: дом, работа, привычные поездки.</li>
+                        <li>Честно о данных: если прогноз неточный, это видно, а не спрятано.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2><span>03</span>Развилки</h2>
+                    <div class="decisions">
+                        <div class="decision">
+                            <span class="label">Главный экран</span>
+                            <h3>Один ответ вместо списка маршрутов</h3>
+                            <p>Сверху — вопрос «Как успеть к 9:00?» и погода. Ниже — три варианта с запасом: метро, такси, каршеринг. Человек выбирает не «самый быстрый», а «самый надёжный».</p>
+                        </div>
+                        <div class="decision">
+                            <span class="label">Прогноз</span>
+                            <h3>Диапазон и «выйти до»</h3>
+                            <p>Вместо одной минуты — интервал и запас. Для метро: «8:48, запас 12 минут, в плохой день 8:51». Для каршеринга: «скорее опоздаешь».</p>
+                        </div>
+                        <div class="decision">
+                            <span class="label">Сценарий</span>
+                            <h3>Шаблоны маршрутов</h3>
+                            <p>Пользователь задаёт свои маршруты и получает детализацию только по ним. Не нужно каждый день искать адрес и заново выбирать способ.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2><span>04</span>Решение</h2>
+                    <p>Прототип собран как живой продукт: карта, шаблоны, прогноз, «пора выходить». Ниже — три ключевых экрана: метро, каршеринг и выбор времени.</p>
+
+                    <figure class="figure figure-phone figure-lead">
+                        <img src="img/gis/p4.webp" alt="Маршрут на метро: шаги, время и запас" loading="lazy">
+                        <figcaption>Маршрут на метро: «выходи до 8:29», запас 12 минут и разбивка по шагам.</figcaption>
+                    </figure>
+
+                    <div class="figure-pair">
+                        <figure class="figure figure-phone">
+                            <img src="img/gis/p5.webp" alt="Маршрут на каршеринге: прогноз и предупреждение" loading="lazy">
+                            <figcaption>Каршеринг: честный прогноз «скорее опоздаешь» и запас по шагам.</figcaption>
+                        </figure>
+                        <figure class="figure figure-phone">
+                            <img src="img/gis/p3.webp" alt="Экран выбора времени прибытия" loading="lazy">
+                            <figcaption>Другое время: прогноз покажет, когда выйти.</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="result-band">
+                        <p class="result-big">145</p>
+                        <p class="result-small">Автотестов прототипа; 2 тестера и 12 версий за неделю наблюдений.</p>
+                    </div>
+
+                    <h2><span>05</span>Проверка</h2>
+                    <p>Прототип прошёл неделю наблюдений за двумя тестерами: смотрели, пользуются ли шаблонами, понимают ли разницу между «надёжно» и «быстро», возвращаются ли. По итогам — 12 версий от 0.8.1 до 0.8.12 и 145 автотестов.</p>
+                    <p>Это не коммерческий продукт и не доказательство product-market fit. Это R&amp;D: проверка гипотезы, что человеку нужен не ещё один навигатор, а ответ «успею ли».</p>
+                    <p class="note"><b>Критерий продолжения.</b> Если тестеры возвращаются и готовы пользоваться этим вместо обычного навигатора — продукт имеет смысл. Если нет — это исследование, а не бизнес.</p>
+                
+                    <div class="evidence">
+                        <div>
+                            <p class="mono">Что бы я измерил</p>
+                            <ul>
+                            <li>Долю тестеров, возвращающихся к сохранённым шаблонам.</li>
+                            <li>Долю поездок, где прогноз совпал с фактом.</li>
+                            <li>Время до ответа «успею / не успею».</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="mono">Как я влиял</p>
+                            <ul>
+                            <li>Сформулировал гипотезу: не маршрут, а «успею ли».</li>
+                            <li>Собрал дизайн-систему и живой прототип.</li>
+                            <li>Провёл неделю наблюдений с двумя тестерами и 12 версий.</li>
+                            </ul>
+                        </div>
+                    </div>
+</section>
+
+                <section>
+                    <h2><span>06</span>Что бы сделал иначе</h2>
+                    <ul class="bullets">
+                        <li>Раньше вышел бы к тестерам: часть решений подтвердилась, но несколько экранов пришлось переделывать после первой недели.</li>
+                        <li>Собрал бы больше количественных данных: сколько раз открывают, какие шаблоны используют.</li>
+                    </ul>
+                </section>
+
+            </article>
+
+            <aside class="case-side" aria-label="Факты о проекте">
+                <dl>
+                    <dt>Роль</dt>
+                    <dd>Продукт и дизайн</dd>
+                    <dt>Платформа</dt>
+                    <dd>Веб-прототип, мобильный сценарий</dd>
+                    <dt>Статус</dt>
+                    <dd>Личный R&amp;D, не коммерческий продукт</dd>
+                    <dt>Проверка</dt>
+                    <dd>2 тестера, неделя наблюдений, 12 версий</dd>
+                    <dt>Тесты</dt>
+                    <dd>145 автотестов прототипа</dd>
+                </dl>
+                <a class="btn btn-primary" href="https://sputnik101.github.io/gis/?demo" target="_blank" rel="noopener noreferrer">Открыть прототип ↗</a>
+            </aside>
+
+        </div>
+
+        <a class="next" href="case-sber.html">
+            <span>
+                <span class="mono">Следующий кейс</span>
+                <span class="next-title">Сбер Страхование <span aria-hidden="true">→</span></span>
+                <span class="next-sub">Заявление о страховом случае: пять шагов, документы, проверка.</span>
+            </span>
+            <img src="img/portfolio/cover-sber.jpg" alt="" loading="lazy">
+        </a>
+
+    </main>
+
+    <footer class="site-foot">
+        
+        <svg class="foot-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18 14h14v72H18zM53 14h14v72H53zM88 14h14v94H88zM18 72h84v14H18z"/></svg><span>© 2026 Сергей Щербаков</span>
+        <span><a href="https://t.me/ionizy" target="_blank" rel="noopener noreferrer">@ionizy</a> · <a href="mailto:ionizy@gmail.com">ionizy@gmail.com</a></span>
+        <a href="#top">Наверх ↑</a>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

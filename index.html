@@ -3,421 +3,192 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Сергей Щербаков — продуктовый дизайнер</title>
-    <meta name="description" content="Сергей Щербаков, Senior UX/UI-дизайнер. Сложные интерфейсы для финансового сектора и госсектора: ГИС, дизайн-системы, продуктовые метрики.">
+    <title>Сергей Щербаков — Senior UX/UI-дизайнер</title>
+    <meta name="description" content="Сергей Щербаков — senior UX/UI-дизайнер. Сложные интерфейсы для ГИС и финтеха: карты, данные, дизайн-системы.">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Сергей Щербаков">
     <meta property="og:locale" content="ru_RU">
-    <meta property="og:url" content="https://sputnik101.github.io/portfolio/">
     <meta property="og:title" content="Сергей Щербаков — Senior UX/UI-дизайнер">
-    <meta property="og:description" content="Проектирую сложные интерфейсы так, чтобы ими было просто пользоваться. ГИС, финтех, дизайн-системы.">
+    <meta property="og:description" content="Сложные интерфейсы для ГИС и финтеха: карты, данные, дизайн-системы.">
     <meta property="og:image" content="https://sputnik101.github.io/portfolio/img/og.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=41">
-    <!-- Yandex.Metrika counter -->
-    <script type="text/javascript">
-        (function(m,e,t,r,i,k,a){
-            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-            m[i].l=1*new Date();
-            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114486975', 'ym');
-
-        ym(114486975, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-
-        // цели: клики по контактам, PDF, резюме, RuStore и кейсам
-        document.addEventListener('click', function (e) {
-            var a = e.target.closest && e.target.closest('a');
-            if (!a) return;
-            var h = a.getAttribute('href') || '', g = null;
-            if (h.indexOf('t.me/') > -1) g = 'telegram';
-            else if (/\.pdf$/.test(h)) g = 'pdf';
-            else if (h.indexOf('hh.ru') > -1) g = 'hh';
-            else if (h.indexOf('mailto:') === 0) g = 'email';
-            else if (h.indexOf('tel:') === 0) g = 'phone';
-            else if (h.indexOf('rustore.ru') > -1) g = 'rustore';
-            else if (h.indexOf('figma.com') > -1) g = 'figma';
-            else if (/case-[a-z]+\.html/.test(h)) g = 'case';
-            if (g && window.ym) ym(114486975, 'reachGoal', g);
-        }, true);
-    </script>
-    <noscript><div><img src="https://mc.yandex.ru/watch/114486975" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-    <!-- /Yandex.Metrika counter -->
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Lora:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 
-    <!-- Верхняя панель: меню, имя, связь -->
-    <header class="topbar">
-        <div class="menu">
-            <button class="pill menu-toggle" type="button" aria-expanded="false" aria-controls="menu-panel">
-                <span class="menu-icon" aria-hidden="true"></span>
-                Меню
-            </button>
-            <nav class="menu-panel" id="menu-panel" aria-label="Разделы" hidden>
-                <a href="#numbers">В цифрах</a>
-                <a href="#skills">Что я делаю</a>
-                <a href="#work">Работы</a>
-                <a href="#route">Путь</a>
-                <a href="#contacts">Контакты</a>
-                <a href="https://hh.ru/resume/530fcd66ff10852aff0039ed1f52454b42476e" target="_blank" rel="noopener noreferrer">Резюме на hh <span class="ext" aria-hidden="true">↗</span></a>
-                <a href="portfolio.pdf" target="_blank" rel="noopener noreferrer">PDF, 5 МБ <span class="ext" aria-hidden="true">↗</span></a>
-            </nav>
-        </div>
-        <a href="#top" class="wordmark">Щербаков</a>
-        <a href="https://t.me/ionizy" class="pill" target="_blank" rel="noopener noreferrer">Написать в Telegram <span class="ext" aria-hidden="true">↗</span></a>
+    <header class="site-head">
+        <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18 14h14v72H18zM53 14h14v72H53zM88 14h14v94H88zM18 72h84v14H18z"/></svg>Сергей Щербаков</a>
+        <nav class="site-nav" aria-label="Разделы">
+            <a href="#work">Работы</a>
+            <a href="#about">Обо мне</a>
+            <a href="#contact">Контакты</a>
+            <a class="nav-cta" href="https://t.me/ionizy" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
+        </nav>
     </header>
 
-    <main id="top">
+    <main>
 
-        <!-- Первый экран: в центре светлая живая схема Москвы -->
-        <section class="hero" aria-label="Сергей Щербаков, продуктовый дизайнер">
-            <canvas class="map" aria-hidden="true"></canvas>
+        <section class="hero wrap" aria-labelledby="hero-title">
+            <p class="hero-status"><span class="status-pill"><span class="dot" aria-hidden="true"></span>Открыт к предложениям</span><span class="hero-place">Москва · офис, гибрид или удалёнка</span></p>
+            <h1 id="hero-title">Проектирую сложные интерфейсы для ГИС и финтеха</h1>
+            <p class="hero-lead">Карты, данные и дизайн-системы. Четыре года в продуктовом дизайне и семь лет в маркетинге: понимаю метрики и язык бизнеса.</p>
 
-            <span class="cross cross-tl" aria-hidden="true"></span>
-            <span class="cross cross-tr" aria-hidden="true"></span>
-            <span class="cross cross-bl" aria-hidden="true"></span>
-            <span class="cross cross-br" aria-hidden="true"></span>
-
-            <!-- метка в центре города -->
-            <div class="here" aria-hidden="true">
-                <span class="here-pin"></span>
-                <span class="here-label">Москва</span>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#work">Смотреть кейсы</a>
+                <a class="btn btn-ghost" href="portfolio-short.pdf" target="_blank" rel="noopener noreferrer">PDF · 3 МБ ↗</a>
+                <a class="link-quiet" href="https://t.me/ionizy" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
             </div>
 
-            <!-- выноски с цифрами, как подписи объектов на карте -->
-            <ul class="callouts" aria-label="Коротко о результатах">
-                <li class="callout callout-a"><span class="pin pin-free" aria-hidden="true"></span><b>+15%</b> к конверсии, Сбер Страхование</li>
-                <li class="callout callout-b"><span class="pin pin-slow" aria-hidden="true"></span><b>на 1–1,5 мес.</b> быстрее выходят модули ГИС</li>
-                <li class="callout callout-c"><span class="pin pin-route" aria-hidden="true"></span><b>8 проектов</b> финтех, B2B, ГИС</li>
-            </ul>
+            
 
-            <!-- легенда загруженности и координаты -->
-            <div class="map-meta" aria-hidden="true">
-                <div class="legend">
-                    <span><i class="lg lg-free"></i>свободно</span>
-                    <span><i class="lg lg-slow"></i>плотно</span>
-                    <span><i class="lg lg-jam"></i>пробка</span>
-                </div>
-                <p class="coords">55.7558° N, 37.6173° E · Москва</p>
-            </div>
-
-
-            <div class="hero-bottom">
-                <div class="hero-text">
-                    <p class="hero-role"><span class="status-dot" aria-hidden="true"></span>Senior UX/UI-дизайнер. Открыт к предложениям</p>
-                    <h1>Проектирую сложные интерфейсы так, чтобы ими было просто пользоваться</h1>
-                    <div class="hero-actions">
-                        <a href="#work" class="pill pill-dark">Смотреть работы</a>
-                        <a href="portfolio.pdf" class="pill" target="_blank" rel="noopener noreferrer">PDF<span class="hide-sm">-версия</span> · 5 МБ <span class="ext" aria-hidden="true">↗</span></a>
-                    </div>
-                </div>
-                <div class="hero-side">
-                    <!-- часы ускоренных суток -->
-                    <div class="sim">
-                        <p class="sim-time"><span class="sim-clock">--:--</span> <span class="sim-phase">день</span></p>
-                        <button class="sim-pause" type="button" aria-pressed="false">Пауза</button>
-                        <div class="sim-plan">
-                            <div class="sim-plan-bar" aria-hidden="true"><i class="sim-plan-now"></i></div>
-                            <div class="sim-plan-ticks" aria-hidden="true"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>
-                            <p class="sim-plan-label">План светофоров: <b class="sim-plan-name">дневной</b></p>
-                        </div>
-                        <label class="sim-speed">
-                            <span>Скорость</span>
-                            <input class="sim-speed-input" type="range" min="0" max="4" step="1" value="2" aria-describedby="sim-note">
-                            <span class="sim-note" id="sim-note">сутки за 4 мин</span>
-                        </label>
-                        <p class="sim-hint">Светофоры на карте нажимаются — у каждого своя карточка</p>
-                        <p class="sim-motto">Карта — мой подход: сложная система, понятная с первого взгляда</p>
-                    </div>
-                    <p>Страхование и финтех в Сбере, ГИС для городского транспорта в ВойсЛинке, B2B-сервисы и продуктовые концепты.</p>
-                </div>
-            </div>
+            <p class="company-line"><span class="mono">Опыт</span> Сбер Страхование · ВойсЛинк · АО «Защитник»</p>
         </section>
 
-        <!-- Бегущая строка -->
-        <div class="ticker" aria-hidden="true">
-            <div class="ticker-track">
-                <span>Сложные интерфейсы</span><i>✦</i><span>Дизайн-системы</span><i>✦</i><span>ГИС</span><i>✦</i><span>Финтех</span><i>✦</i><span>Карты и дашборды</span><i>✦</i><span>ИИ в работе</span><i>✦</i><span>Figma</span><i>✦</i>
-                <span>Сложные интерфейсы</span><i>✦</i><span>Дизайн-системы</span><i>✦</i><span>ГИС</span><i>✦</i><span>Финтех</span><i>✦</i><span>Карты и дашборды</span><i>✦</i><span>ИИ в работе</span><i>✦</i><span>Figma</span><i>✦</i>
+        <section class="work wrap" id="work" aria-labelledby="work-title">
+            <div class="section-head">
+                <h2 class="mono" id="work-title">Избранные работы</h2>
+                <p class="mono">2022—2026</p>
             </div>
-        </div>
 
-        <!-- В цифрах -->
-        <section class="section frame" id="numbers">
-            <p class="label">[ в цифрах ]</p>
-            <div class="numbers">
-                <div class="number n-lime">
-                    <p class="number-value">+15%</p>
-                    <p class="number-label">к конверсии сайта Сбер Страхования после редизайна</p>
-                </div>
-                <div class="number n-orange">
-                    <p class="number-value">1–1,5 мес.</p>
-                    <p class="number-label">быстрее выходит каждый новый модуль ГИС благодаря дизайн-системе</p>
-                </div>
-                <div class="number n-pink">
-                    <p class="number-value">4+ года</p>
-                    <p class="number-label">в продуктовом дизайне</p>
-                </div>
-                <div class="number n-sky">
-                    <p class="number-value">7 лет</p>
-                    <p class="number-label">в маркетинге до этого: понимаю метрики и язык бизнеса</p>
-                </div>
-            </div>
+            <a class="work-row" href="case-sber.html">
+                <span class="work-year">2022—2023</span>
+                <span class="work-cover"><img src="img/portfolio/cover-sber.jpg" alt="" loading="lazy" width="1748" height="832"></span>
+                <span class="work-main">
+                    <span class="work-title">Сбер Страхование</span>
+                    <span class="work-desc">Заявление о страховом случае: вход, анкета, документы, проверка, статус.</span>
+                </span>
+                <span class="work-role">Ведущий UX/UI-дизайнер</span>
+                <span class="work-result"><b>5 шагов</b><span class="work-result-label">вместо длинной анкеты</span><span class="work-note">Черновик и проверка документов</span></span>
+                <span class="work-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="work-row" href="case-voicelink.html">
+                <span class="work-year">2023—2026</span>
+                <span class="work-cover"><img src="img/portfolio/cover-voicelink.jpg" alt="" loading="lazy" width="1748" height="832"></span>
+                <span class="work-main">
+                    <span class="work-title">ВойсЛинк</span>
+                    <span class="work-desc">ГИС управления транспортом города: адаптивные зоны, ленты координации, дизайн-система.</span>
+                </span>
+                <span class="work-role">Ведущий UX/UI-дизайнер</span>
+                <span class="work-result"><b>1—1,5 мес.</b><span class="work-result-label">быстрее выходят модули</span><span class="work-note">Оценка команды</span></span>
+                <span class="work-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="work-row" href="case-zarubka.html">
+                <span class="work-year">2026</span>
+                <span class="work-cover"><img src="img/zarubka-cover.jpg" alt="" loading="lazy" width="1340" height="820"></span>
+                <span class="work-main">
+                    <span class="work-title">Зарубка</span>
+                    <span class="work-desc">Android-календарь без рекламы и подписок: задачи, заметки голосом и видеокружками.</span>
+                </span>
+                <span class="work-role">Продукт и дизайн</span>
+                <span class="work-result"><b>1.0</b><span class="work-result-label">в RuStore</span><span class="work-note">21.11.2026, затем 1.0.1</span></span>
+                <span class="work-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="work-row" href="case-gis.html">
+                <span class="work-year">2026</span>
+                <span class="work-cover"><img src="img/gis-cover.jpg" alt="" loading="lazy" width="720" height="405"></span>
+                <span class="work-main">
+                    <span class="work-title">Своя ГИС</span>
+                    <span class="work-desc">Навигатор для пеших: «успею ли», шаблоны маршрутов, прогноз диапазоном.</span>
+                </span>
+                <span class="work-role">Продукт и дизайн</span>
+                <span class="work-result"><b>145</b><span class="work-result-label">тестов прототипа</span><span class="work-note">2 тестера и 12 версий</span></span>
+                <span class="work-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <p class="work-foot">2026 · АО «Защитник» — UX/UI-дизайнер: MVP и редизайн интерфейса, три раздела в разработке. Проект под NDA.</p>
         </section>
 
-        <!-- Что я делаю: ряд карточек-папок, заходящих друг на друга -->
-        <section class="section frame" id="skills">
-            <p class="label">[ что я делаю ]</p>
-            <h2>Беру сложное и делаю понятным</h2>
+        <section class="principles wrap" aria-labelledby="principles-title">
+            <div class="section-head">
+                <h2 class="mono" id="principles-title">Как я работаю</h2>
+                <p class="mono">Три правила</p>
+            </div>
 
-            <div class="deck stickers">
-                <article class="sticker s-lime">
-                    <p class="sticker-key">↳ интерфейсы</p>
-                    <h3>Интерфейсы с большим количеством данных</h3>
-                    <p>Карты, панели, таблицы и формы, в которых пользователь не теряется.</p>
-                    <ul class="sticker-tags"><li>ГИС</li><li>B2G</li><li>B2B</li></ul>
+            <div class="principles-grid">
+                <article class="principle">
+                    <span class="num">01</span>
+                    <h3>Сначала задача, потом экран</h3>
+                    <p>Начинаю с вопроса «какое решение примет человек», а не с референсов. Макет — следствие сценария, а не наоборот.</p>
                 </article>
-                <article class="sticker s-orange">
-                    <p class="sticker-key">↳ системы</p>
-                    <h3>Дизайн-системы</h3>
-                    <p>Библиотеки компонентов, которыми пользуются и дизайнеры, и фронтенд.</p>
-                    <ul class="sticker-tags"><li>Figma</li><li>Компоненты</li></ul>
+                <article class="principle">
+                    <span class="num">02</span>
+                    <h3>Сложное — в структуру</h3>
+                    <p>Карты, таблицы и формы: сначала модель данных и путь пользователя, потом визуал. Если структура плохая, красота не спасёт.</p>
                 </article>
-                <article class="sticker s-pink">
-                    <p class="sticker-key">↳ метрики</p>
-                    <h3>Дизайн, который двигает цифры</h3>
-                    <p>Связываю решения с конверсией и сроками вывода продукта.</p>
-                    <ul class="sticker-tags"><li>Конверсия</li><li>Time to market</li></ul>
-                </article>
-                <article class="sticker s-sky">
-                    <p class="sticker-key">↳ графика</p>
-                    <h3>Визуальные концепции</h3>
-                    <p>Графика и иллюстрации для маркетинга и рекламных кампаний.</p>
-                    <ul class="sticker-tags"><li>Photoshop</li><li>Illustrator</li><li>Blender</li></ul>
+                <article class="principle">
+                    <span class="num">03</span>
+                    <h3>Проверяю, а не защищаю</h3>
+                    <p>Интервью, пилот, аналитика. Если данных нет — говорю об этом прямо, а не рисую красивую метрику.</p>
                 </article>
             </div>
         </section>
 
-        <!-- Работы: кейсы -->
-        <section class="section frame" id="work">
-            <p class="label">[ работы ]</p>
-            <h2>Избранные проекты</h2>
-
-            <div class="folders">
-                <article class="folder folder-sber">
-                    <p class="folder-tab"><span class="marker" aria-hidden="true"></span>2022–2023</p>
-                    <div class="folder-body">
-                        <a class="folder-cover" href="case-sber.html" aria-label="Открыть кейс Сбер Страхования">
-                            <img class="cover-shot" src="img/portfolio/cover-sber.jpg" alt="" loading="lazy" width="1748" height="832">
-                        </a>
-                        <h3>Сбер Страхование</h3>
-                        <dl class="props">
-                            <div><dt>Роль</dt><dd>Руководитель UX/UI-группы</dd></div>
-                            <div><dt>Что сделал</dt><dd>Полный редизайн сайтов «Сбербанк страхование» и «Сбербанк страхование жизни» для десктопа и мобильных, калькуляторы страховых продуктов, интерфейсы мобильного приложения, визуальная система для рекламы</dd></div>
-                        </dl>
-                        <p class="folder-result">+15% к конверсии сайта</p>
-                        <a class="pill pill-line folder-link" href="case-sber.html">Смотреть кейс</a>
-                    </div>
-                </article>
-
-                <article class="folder folder-vl">
-                    <p class="folder-tab"><span class="marker" aria-hidden="true"></span>2023–2026</p>
-                    <div class="folder-body">
-                        <a class="folder-cover" href="case-voicelink.html" aria-label="Открыть кейс ВойсЛинк">
-                            <img class="cover-shot" src="img/portfolio/cover-voicelink.jpg" alt="" loading="lazy" width="1748" height="832">
-                        </a>
-                        <h3>ВойсЛинк</h3>
-                        <dl class="props">
-                            <div><dt>Роль</dt><dd>Ведущий UX/UI-дизайнер</dd></div>
-                            <div><dt>Что сделал</dt><dd>Переработал интерфейс ГИС управления транспортными потоками города для администраций, губернаторов и транспортных инженеров; создал дизайн-систему для дизайнеров и фронтенда</dd></div>
-                        </dl>
-                        <p class="folder-result">Каждый новый модуль выходит на 1–1,5 месяца быстрее</p>
-                        <a class="pill pill-line folder-link" href="case-voicelink.html">Смотреть кейс</a>
-                    </div>
-                </article>
-
-                <article class="folder folder-zb">
-                    <p class="folder-tab"><span class="marker" aria-hidden="true"></span>Пет-проект</p>
-                    <div class="folder-body">
-                        <a class="folder-cover" href="https://www.rustore.ru/catalog/app/ru.zarubka.app" target="_blank" rel="noopener noreferrer" aria-label="Открыть «Зарубку» в RuStore">
-                            <img class="cover-shot" src="img/portfolio/cover-zarubka-wide.jpg" alt="" loading="lazy" width="1340" height="820">
-                        </a>
-                        <h3>Зарубка</h3>
-                        <dl class="props">
-                            <div><dt>Роль</dt><dd>Продукт и дизайн</dd></div>
-                            <div><dt>Что сделал</dt><dd>Придумал концепцию и дизайн Android-приложения: календарь, задачи и заметки текстом, голосом и видеокружками. Вёл продукт от идеи до релиза: требования к MVP, приоритеты, тестирование, публикация</dd></div>
-                        </dl>
-                        <p class="folder-ai">Код написан с помощью ИИ</p>
-                        <p class="folder-result">Опубликовано в RuStore</p>
-                        <a class="pill pill-line folder-link" href="https://www.rustore.ru/catalog/app/ru.zarubka.app" target="_blank" rel="noopener noreferrer">Открыть в RuStore <span class="ext" aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-
-                <article class="folder folder-vz">
-                    <p class="folder-tab"><span class="marker" aria-hidden="true"></span>Концепт</p>
-                    <div class="folder-body">
-                        <a class="folder-cover" href="case-vzr.html" aria-label="Открыть кейс о покупке страховки в путешествие">
-                            <img class="cover-shot" src="img/portfolio/cover-vzr.jpg" alt="" loading="lazy" width="1748" height="832">
-                        </a>
-                        <h3>Страховка в путешествие</h3>
-                        <dl class="props">
-                            <div><dt>Роль</dt><dd>UX/UI-дизайнер</dd></div>
-                            <div><dt>Что сделал</dt><dd>Разобрал покупку ВЗР у Сбер Страхования, Ингосстраха и Альфа-страхования и предложил путь, где цена видна после трёх полей, а защита выбирается по сценарию поездки</dd></div>
-                        </dl>
-                        <p class="folder-ai">Экраны сгенерированы ИИ по моему ТЗ</p>
-                        <p class="folder-result">Инсайты, принципы и гипотезы с метриками</p>
-                        <a class="pill pill-line folder-link" href="case-vzr.html">Смотреть кейс</a>
-                    </div>
-                </article>
-
-                <article class="folder folder-zs">
-                    <p class="folder-tab"><span class="marker" aria-hidden="true"></span>2026</p>
-                    <div class="folder-body">
-                        <div class="folder-cover" aria-hidden="true">
-                            <img src="img/portfolio/ZSlogo.png" alt="" loading="lazy" width="874" height="416">
-                        </div>
-                        <h3>АО «Защитник»</h3>
-                        <dl class="props">
-                            <div><dt>Роль</dt><dd>UX/UI-дизайнер</dd></div>
-                            <div><dt>Что сделал</dt><dd>За 4 месяца спроектировал MVP продукта, а затем редизайн интерфейса: компоненты, спецификации и экраны для разработки</dd></div>
-                        </dl>
-                        <p class="folder-result">MVP и редизайн за 4 месяца, три раздела ушли в разработку</p>
-                        <p class="folder-nda">Проект под строгим NDA — расскажу на собеседовании в рамках разрешённого</p>
-                    </div>
-                </article>
-
-                <article class="folder folder-hv">
-                    <p class="folder-tab"><span class="marker" aria-hidden="true"></span>Концепт</p>
-                    <div class="folder-body">
-                        <a class="folder-cover" href="case-hostvds.html" aria-label="Открыть кейс HostVDS">
-                            <img class="cover-shot" src="img/portfolio/cover-hostvds.jpg" alt="" loading="lazy" width="1748" height="832">
-                        </a>
-                        <h3>HostVDS</h3>
-                        <dl class="props">
-                            <div><dt>Роль</dt><dd>UX/UI-дизайнер</dd></div>
-                            <div><dt>Что сделал</dt><dd>Разобрал главную облачного хостинга «было → стало» и предложил конфигуратор сервера с итоговой ценой на первом экране; страницы тарифов и локаций, мобильная версия</dd></div>
-                        </dl>
-                        <p class="folder-result">Шесть проблемных зон, решение и гипотезы с метриками</p>
-                        <a class="pill pill-line folder-link" href="case-hostvds.html">Смотреть кейс</a>
-                    </div>
-                </article>
-
-                <article class="folder folder-se">
-                    <p class="folder-tab"><span class="marker" aria-hidden="true"></span>Заказ</p>
-                    <div class="folder-body">
-                        <a class="folder-cover" href="case-systeme.html" aria-label="Открыть кейс Систэм Электрик">
-                            <img class="cover-shot" src="img/portfolio/cover-systeme.jpg" alt="" loading="lazy" width="1748" height="832">
-                        </a>
-                        <h3>Систэм Электрик</h3>
-                        <dl class="props">
-                            <div><dt>Роль</dt><dd>UX/UI-дизайнер</dd></div>
-                            <div><dt>Что сделал</dt><dd>Разобрал сценарии сайта systeme.ru и предложил, как сократить путь до каталога до трёх шагов и упростить заявку; макеты главной, линейки, каталога и формы</dd></div>
-                        </dl>
-                        <p class="folder-result">Заказчик взял предложения в работу</p>
-                        <a class="pill pill-line folder-link" href="case-systeme.html">Смотреть кейс</a>
-                    </div>
-                </article>
-
-                <article class="folder folder-free">
-                    <p class="folder-tab"><span class="marker" aria-hidden="true"></span>Частные заказчики</p>
-                    <div class="folder-body">
-                        <a class="folder-cover" href="https://www.figma.com/design/rB2tL3rSCTp4kgsamEe9Dk/Freelance?node-id=1-3142&t=pcoCMW6LA8TJE9wA-1" target="_blank" rel="noopener noreferrer" aria-label="Открыть фриланс-макеты в Figma">
-                            <img src="img/portfolio/FLL2.png" alt="" loading="lazy" width="874" height="416">
-                        </a>
-                        <h3>Фриланс</h3>
-                        <dl class="props">
-                            <div><dt>Роль</dt><dd>Дизайнер</dd></div>
-                            <div><dt>Что сделал</dt><dd>Проекты от разбора задачи до готовых макетов</dd></div>
-                        </dl>
-                        <a class="pill pill-line folder-link" href="https://www.figma.com/design/rB2tL3rSCTp4kgsamEe9Dk/Freelance?node-id=1-3142&t=pcoCMW6LA8TJE9wA-1" target="_blank" rel="noopener noreferrer">Макеты в Figma <span class="ext" aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
+        <section class="about wrap" id="about" aria-labelledby="about-title">
+            <div class="section-head">
+                <h2 class="mono" id="about-title">Обо мне</h2>
+                <p class="mono">Москва</p>
             </div>
-        </section>
 
-        <!-- Путь: тёмный блок с шагами, как «наш подход» у Броско -->
-        <section class="dark" id="route">
-            <div class="dark-inner frame">
-                <div class="dark-head">
-                    <p class="label">[ путь ]</p>
-                    <h2>От рекламного креатива к сложным продуктам</h2>
-                    <p class="dark-lead">Окончил МПГУ им. Ленина в 2015 году по специальности «Политология». На 5-м курсе как один из лучших студентов потока получил стажировку в Государственной Думе РФ.</p>
-                    <img class="dark-photo" src="img/iam.jpg" alt="Сергей Щербаков" width="960" height="1280" loading="lazy">
+            <div class="about-grid">
+                <figure class="about-photo">
+                    <img src="img/iam.jpg" alt="Сергей Щербаков" width="960" height="1280" loading="lazy">
+                    <figcaption><span>Сергей Щербаков</span><span>Москва, 2026</span></figcaption>
+                </figure>
+                <div class="about-text">
+                    <p>Меня зовут Сергей. Проектирую интерфейсы, в которых много данных: карты, панели, таблицы, формы.</p>
+                    <p>Четыре года в продуктовом дизайне, до этого семь лет в маркетинге. Поэтому говорю с бизнесом на одном языке: обсуждаю не «красиво», а конверсию, сроки и стоимость поддержки.</p>
+                    <p class="about-quote">Люблю, когда сложная система становится понятной с первого взгляда. Не люблю декоративные дашборды и исследования ради галочки.</p>
+
+                    <ol class="career">
+                        <li><span class="y">2026</span><span>АО «Защитник», UX/UI-дизайнер — MVP и редизайн интерфейса, три раздела в разработке. NDA.</span></li>
+                        <li><span class="y">2023—2026</span><span>ВойсЛинк, ведущий UX/UI-дизайнер — ГИС для городского транспорта и дизайн-система.</span></li>
+                        <li><span class="y">2022—2023</span><span>Сбер Страхование, ведущий UX/UI-дизайнер (в штате — руководитель группы) — два сайта, кабинет, калькуляторы.</span></li>
+                        <li><span class="y">2015—2022</span><span>Маркетинг: реклама, стратегия, KPI. Последняя роль — руководитель отдела в «Гудке».</span></li>
+                    </ol>
                 </div>
-
-                <ol class="steps">
-                    <li class="step">
-                        <p class="step-year">↳ 2015–2021</p>
-                        <h3>Маркетинг</h3>
-                        <p>Рекламный креатив: баннеры, сценарии, съёмка и монтаж промо-роликов. Научился мерить работу цифрами.</p>
-                    </li>
-                    <li class="step">
-                        <p class="step-year">↳ 2021–2022</p>
-                        <h3>«Гудок», руководитель отдела маркетинга и рекламы</h3>
-                        <p>Стратегия продвижения, бюджет, контент-план и система KPI. Охваты выросли больше чем на 30%.</p>
-                    </li>
-                    <li class="step">
-                        <p class="step-year">↳ 2022–2023</p>
-                        <h3>Сбер Страхование, руководитель UX/UI-группы</h3>
-                        <p>Редизайн двух сайтов и калькуляторов, интерфейсы мобильного приложения, визуальная система для рекламы.</p>
-                    </li>
-                    <li class="step">
-                        <p class="step-year">↳ 2023–2026</p>
-                        <h3>ВойсЛинк, ведущий UX/UI-дизайнер</h3>
-                        <p>ГИС управления транспортными потоками города и дизайн-система для дизайнеров и фронтенда.</p>
-                    </li>
-                    <li class="step">
-                        <p class="step-year">↳ 2026</p>
-                        <h3>АО «Защитник», UX/UI-дизайнер</h3>
-                        <p>За 4 месяца — MVP продукта и редизайн интерфейса. Три раздела ушли в разработку.</p>
-                    </li>
-                    <li class="step step-now">
-                        <p class="step-year"><span class="status-dot" aria-hidden="true"></span>Сейчас</p>
-                        <h3>Ищу работу</h3>
-                        <p>Senior UX/UI- или продуктовый дизайнер, полная занятость: офис, гибрид или удалёнка.</p>
-                    </li>
-                </ol>
             </div>
         </section>
 
-        <!-- Контакты -->
-        <section class="section frame contacts" id="contacts">
-            <p class="label">[ контакты ]</p>
-            <h2 class="contacts-title">Связаться со мной</h2>
-            <p class="contacts-note">Открыт к предложениям продуктовых команд. Быстрее всего отвечаю в Telegram.</p>
-            <ul class="contacts-list">
-                <li>
-                    <span>Telegram</span>
-                    <a href="https://t.me/ionizy" target="_blank" rel="noopener noreferrer">@ionizy</a>
-                </li>
-                <li>
-                    <span>Телефон</span>
-                    <a href="tel:+79680140400">+7 968 014 04 00</a>
-                </li>
-                <li>
-                    <span>Почта</span>
-                    <a href="mailto:ionizy@gmail.com">ionizy@gmail.com</a>
-                </li>
-                <li>
-                    <span>Резюме</span>
-                    <a href="https://hh.ru/resume/530fcd66ff10852aff0039ed1f52454b42476e" target="_blank" rel="noopener noreferrer">hh.ru <span class="ext" aria-hidden="true">↗</span></a>
-                </li>
-            </ul>
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div class="wrap">
+                <h2 id="contact-title">Связаться со мной</h2>
+                <p class="contact-lead">Открыт к senior-ролям в продуктовых командах. Быстрее всего отвечаю в Telegram.</p>
+
+                <div class="contact-links">
+                    <a href="https://t.me/ionizy" target="_blank" rel="noopener noreferrer">
+                        <span>Telegram</span>
+                        <strong>@ionizy</strong>
+                    </a>
+                    <a href="mailto:ionizy@gmail.com">
+                        <span>Почта</span>
+                        <strong>ionizy@gmail.com</strong>
+                    </a>
+                    <a href="tel:+79680140400">
+                        <span>Телефон</span>
+                        <strong>+7 968 014 04 00</strong>
+                    </a>
+                    <a href="https://hh.ru/resume/530fcd66ff10852aff0039ed1f52454b42476e" target="_blank" rel="noopener noreferrer">
+                        <span>Резюме</span>
+                        <strong>hh.ru ↗</strong>
+                    </a>
+                </div>
+            </div>
         </section>
+
     </main>
 
-    <footer class="footer">
-        <p>© 2026 Сергей Щербаков</p>
-        <p><a href="#top">Наверх ↑</a></p>
-        <p class="cookie-note">Сайт использует cookie Яндекс Метрики, чтобы считать посещения.</p>
+    <footer class="site-foot">
+        
+        <svg class="foot-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18 14h14v72H18zM53 14h14v72H53zM88 14h14v94H88zM18 72h84v14H18z"/></svg><span>© 2026 Сергей Щербаков</span>
+        <span>Москва · офис, гибрид или удалёнка</span>
+        <a href="#top">Наверх ↑</a>
     </footer>
 
-    <script src="script.js?v=17"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
