@@ -1234,3 +1234,11 @@ body.lightbox-lock { overflow: hidden; }
     .evidence > div + div { border-left: 0; border-top: 1px solid var(--line); }
     .evidence li { font-size: 14px; }
 }
+
+.cookie-note {
+    flex-basis: 100%;
+    margin-top: 4px;
+    font-size: 11px;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.45);
+}
