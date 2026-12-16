@@ -242,7 +242,7 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     color: var(--ink);
 }
 
-.btn-ghost:hover { border-color: var(--ink); background: var(--surface); }
+.btn-ghost:hover { border-color: var(--line-strong); background: #ECE8DF; }
 
 .hero-actions .link-quiet { margin-left: 10px; }
 
