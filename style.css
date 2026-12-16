@@ -163,24 +163,21 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     color: var(--muted);
 }
 
-.status-pill {
+.status-open {
     display: inline-flex;
     align-items: center;
-    padding: 6px 11px 6px 9px;
-    border-radius: 999px;
-    background: var(--ok-soft);
-    color: var(--ok);
+    gap: 7px;
     font-size: 13px;
-    font-weight: 500;
-    line-height: 1;
+    color: var(--ink);
+    line-height: 1.4;
 }
 
-.status-pill .dot {
+.status-open .dot {
     width: 6px;
     height: 6px;
-    margin-right: 7px;
+    border-radius: 50%;
     background: var(--ok);
-    vertical-align: 0;
+    flex: none;
 }
 
 .hero-place { font-size: 13px; color: var(--muted); }
