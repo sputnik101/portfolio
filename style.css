@@ -1058,6 +1058,8 @@ body.lightbox-lock { overflow: hidden; }
         gap: 18px;
     }
 
+    .work-cover { width: 100%; }
+
     .case-grid { grid-template-columns: minmax(0, 1fr) 240px; gap: 40px; }
 }
 
