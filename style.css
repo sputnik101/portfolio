@@ -339,21 +339,6 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     box-shadow: 0 10px 30px rgba(23, 22, 20, 0.08);
 }
 
-.work-row::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 18px;
-    bottom: 18px;
-    width: 32px;
-    background: linear-gradient(90deg, var(--accent) 0%, rgba(198, 60, 47, 0.55) 35%, rgba(198, 60, 47, 0) 100%);
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.2s;
-}
-
-.work-row:hover::before { opacity: 1; }
-
 .work-year {
     padding-top: 5px;
     font-family: var(--mono);
