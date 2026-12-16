@@ -244,6 +244,8 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
 
 .btn-ghost:hover { border-color: var(--ink); background: var(--surface); }
 
+.hero-actions .link-quiet { margin-left: 10px; }
+
 .link-quiet {
     font-size: 14px;
     color: var(--muted);
