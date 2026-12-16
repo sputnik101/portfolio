@@ -51,6 +51,14 @@
         if (event.target === box) close();
     });
     document.addEventListener('keydown', event => {
-        if (event.key === 'Escape' && box.classList.contains('is-open')) close();
+        if (!box.classList.contains('is-open')) return;
+        if (event.key === 'Escape') {
+            close();
+            return;
+        }
+        if (event.key === 'Tab') {
+            event.preventDefault();
+            closeBtn.focus({ preventScroll: true });
+        }
     });
 })();
