@@ -288,20 +288,6 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     line-height: 1.4;
 }
 
-.company-line {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 10px 14px;
-    margin: 26px 0 0;
-    padding-top: 18px;
-    border-top: 1px solid var(--line);
-    font-size: 15px;
-    color: var(--ink);
-}
-
-.company-line .mono { color: var(--accent); }
-
 /* ===== Работы ===== */
 
 .work { padding-bottom: clamp(48px, 6vw, 72px); }
