@@ -222,10 +222,10 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     line-height: 1.2;
     text-decoration: none;
     cursor: pointer;
-    transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.12s;
 }
 
-.btn:active { transform: translateY(1px); }
+.btn:active { transform: scale(0.97) translateY(1px); }
 
 .btn-primary {
     background: var(--ink);
