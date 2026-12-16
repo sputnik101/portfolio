@@ -345,9 +345,10 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     left: 0;
     top: 18px;
     bottom: 18px;
-    width: 2px;
-    background: var(--accent);
+    width: 32px;
+    background: linear-gradient(90deg, var(--accent) 0%, rgba(198, 60, 47, 0.55) 35%, rgba(198, 60, 47, 0) 100%);
     opacity: 0;
+    pointer-events: none;
     transition: opacity 0.2s;
 }
 
