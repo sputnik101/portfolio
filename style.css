@@ -290,7 +290,7 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
 
 /* ===== Работы ===== */
 
-.work { padding-bottom: clamp(48px, 6vw, 72px); }
+.work { padding-bottom: clamp(32px, 3vw, 36px); }
 
 .work .section-head { margin-bottom: 12px; }
 
@@ -455,8 +455,8 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
 /* ===== Принципы ===== */
 
 .principles {
-    padding-top: clamp(48px, 6vw, 72px);
-    padding-bottom: clamp(48px, 6vw, 64px);
+    padding-top: clamp(32px, 3vw, 36px);
+    padding-bottom: clamp(24px, 3vw, 32px);
 }
 
 .principles-grid {
@@ -489,7 +489,7 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
 /* ===== Обо мне ===== */
 
 .about {
-    padding-top: clamp(48px, 6vw, 64px);
+    padding-top: clamp(24px, 3vw, 32px);
     padding-bottom: clamp(64px, 8vw, 96px);
 }
 
