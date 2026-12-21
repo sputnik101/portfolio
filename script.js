@@ -3,7 +3,7 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
 
-    const shots = [...document.querySelectorAll('.figure img')];
+    const shots = [...document.querySelectorAll('.figure img, .graphic-card img')];
     if (!shots.length) return;
 
     const box = document.createElement('div');
