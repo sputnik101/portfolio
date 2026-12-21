@@ -153,6 +153,11 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     padding-bottom: clamp(40px, 5vw, 64px);
 }
 
+.hero-kicker {
+    margin: 0 0 14px;
+    color: var(--accent);
+}
+
 .hero-status {
     display: flex;
     flex-wrap: wrap;
