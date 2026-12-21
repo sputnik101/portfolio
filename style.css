@@ -1069,7 +1069,69 @@ body.lightbox-lock { overflow: hidden; }
 
 .graphic-stack img { border-radius: 10px; }
 
-.work-more { margin-top: 20px; }
+.work-more {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 20px;
+    padding: 18px 20px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--surface);
+    color: var(--ink);
+    text-decoration: none;
+    transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
+}
+
+.work-more:hover {
+    border-color: var(--accent);
+    background: #FFFFFF;
+    box-shadow: 0 10px 30px rgba(23, 22, 20, 0.08);
+}
+
+.work-more-copy { min-width: 0; }
+
+.work-more-copy .mono {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--accent);
+}
+
+.work-more-title {
+    display: block;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    transition: color 0.2s;
+}
+
+.work-more:hover .work-more-title { color: var(--accent); }
+
+.work-more-thumbs {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+    flex: none;
+}
+
+.work-more-thumbs img {
+    width: 64px;
+    height: 64px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    object-fit: cover;
+    background: var(--paper);
+}
+
+.work-more-arrow {
+    flex: none;
+    font-size: 20px;
+    line-height: 1;
+    transition: transform 0.2s;
+}
+
+.work-more:hover .work-more-arrow { transform: translate(3px, -3px); }
 
 @media (max-width: 960px) {
     .graphics-grid { column-count: 2; }
@@ -1077,6 +1139,12 @@ body.lightbox-lock { overflow: hidden; }
 
 @media (max-width: 600px) {
     .graphics-grid { column-count: 1; }
+}
+
+@media (max-width: 720px) {
+    .work-more { gap: 16px; padding: 16px; }
+    .work-more-thumbs { display: none; }
+    .work-more-title { font-size: 18px; }
 }
 
 /* ===== Адаптив ===== */
