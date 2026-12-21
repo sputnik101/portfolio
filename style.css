@@ -285,13 +285,14 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     border-bottom: 1px solid var(--line);
     border-radius: 4px;
     text-decoration: none;
-    transition: background-color 0.2s, box-shadow 0.2s;
+    transition: background-color 0.2s, box-shadow 0.2s, transform 0.2s;
 }
 
 .work-row:hover {
     z-index: 1;
     background: #FFFFFF;
     box-shadow: 0 10px 30px rgba(23, 22, 20, 0.08);
+    transform: translateY(-2px);
 }
 
 .work-head {
@@ -409,11 +410,17 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     padding-top: 2px;
     font-size: 20px;
     line-height: 1;
-    transition: transform 0.2s;
+    transition: transform 0.2s, opacity 0.2s;
 }
 
 .work-row:hover .work-title { color: var(--accent); }
 .work-row:hover .work-arrow { transform: translate(3px, -3px); }
+
+@media (hover: hover) and (pointer: fine) {
+    .work-arrow { opacity: 0; }
+    .work-row:hover .work-arrow,
+    .work-row:focus-visible .work-arrow { opacity: 1; }
+}
 
 .work-foot {
     margin: 18px 0 0;
@@ -1237,6 +1244,7 @@ body.lightbox-lock { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition: none !important; animation: none !important; }
+    .work-row:hover { transform: none; }
 }
 
 @media (max-width: 600px) {
