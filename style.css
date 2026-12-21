@@ -159,8 +159,8 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     left: 0;
     top: clamp(40px, 6vw, 72px);
     margin: 0;
-    font-size: 11px;
-    letter-spacing: 0.18em;
+    font-size: 14px;
+    letter-spacing: 0.16em;
     white-space: nowrap;
     writing-mode: vertical-rl;
     transform: rotate(180deg);
