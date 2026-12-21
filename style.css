@@ -149,12 +149,21 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
 /* ===== Первый экран ===== */
 
 .hero {
+    position: relative;
     padding-top: clamp(40px, 6vw, 72px);
     padding-bottom: clamp(40px, 5vw, 64px);
 }
 
 .hero-kicker {
-    margin: 0 0 14px;
+    position: absolute;
+    left: 0;
+    top: clamp(40px, 6vw, 72px);
+    margin: 0;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    white-space: nowrap;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
     color: var(--accent);
 }
 
@@ -1260,6 +1269,14 @@ body.lightbox-lock { overflow: hidden; }
 @media (max-width: 720px) {
     .site-nav a:not(.nav-cta):not([href="#work"]) { display: none; }
     .site-nav .nav-cta { margin-left: 0; }
+    .hero-kicker {
+        position: static;
+        margin: 0 0 14px;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        writing-mode: horizontal-tb;
+        transform: none;
+    }
 }
 
 @media (max-width: 600px) {
