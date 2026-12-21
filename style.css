@@ -154,8 +154,20 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
 }
 
 .hero-kicker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     margin: 0 0 14px;
+    font-size: 13px;
     color: var(--accent);
+}
+
+.hero-kicker::before {
+    content: "";
+    width: 26px;
+    height: 1px;
+    flex: none;
+    background: var(--accent);
 }
 
 .hero-status {
