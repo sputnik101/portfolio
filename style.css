@@ -272,6 +272,7 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
 }
 
 .section-head p { margin: 0; }
+.section-head h2 { margin: 0; }
 
 .work-row {
     display: grid;
