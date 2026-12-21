@@ -1069,7 +1069,7 @@ body.lightbox-lock { overflow: hidden; }
 
 .graphic-stack img { border-radius: 10px; }
 
-.about-more { margin-top: 20px; }
+.work-more { margin-top: 20px; }
 
 @media (max-width: 960px) {
     .graphics-grid { column-count: 2; }
