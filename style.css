@@ -429,7 +429,7 @@ body.is-scrolled .site-head { border-bottom-color: var(--line); }
     gap: 24px;
     margin-top: 18px;
     padding: 16px 18px;
-    border: 1px solid var(--line);
+    border: 1px dashed var(--line-strong);
     border-radius: 4px;
     background: transparent;
 }
